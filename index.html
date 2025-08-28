@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Green Home Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="outer-layer">
+        <header>
+            <img src="icons/LOGO.jpg" alt="Nature Green Logo" class="header-logo">
+            <h1><span class="icon"></span> Nature Green</h1>
+            <div class="datetime-container">
+                <div id="current-time"></div>
+                <div id="current-date"></div>
+            </div>
+                <div class="search-section">
+                    <input type="text" id="search-bar" placeholder="Search the web...">
+                    <button id="search-button">Search</button>
+                </div>
+            </header>
+
+        <main>
+            <section class="ai-tools-list">
+                <h2>Popular AI Tools</h2>
+                <div id="ai-tools-grid" class="ai-tools-grid">
+                    <!-- Existing AI Tools -->
+                    <a href="https://chat.openai.com/" target="_blank" class="ai-tool-card">
+                        <div class="tool-icon">🤖</div>
+                        <h3>ChatGPT</h3>
+                    </a>
+                    <a href="https://gemini.google.com/" target="_blank" class="ai-tool-card">
+                        <div class="tool-icon">♊</div>
+                        <h3>Gemini</h3>
+                    </a>
+                    <a href="https://www.anthropic.com/index/claude" target="_blank" class="ai-tool-card">
+                        <div class="tool-icon">📜</div>
+                        <h3>Claude</h3>
+                    </a>
+                    <a href="https://www.midjourney.com/" target="_blank" class="ai-tool-card">
+                        <div class="tool-icon">🎨</div>
+                        <h3>MidJourney</h3>
+                    </a>
+                    <a href="https://copilot.microsoft.com/" target="_blank" class="ai-tool-card">
+                        <div class="tool-icon">✈️</div>
+                        <h3>Microsoft Copilot</h3>
+                    </a>
+                </div>
+            </section>
+
+            <div class="two-column-grid">
+                <!-- New Todo List Section -->
+                <section class="todo-list-section">
+                    <h2>My Tasks</h2>
+                    <div class="todo-container">
+                        <div class="todo-input-group">
+                            <input type="text" id="todo-input" placeholder="Add a new task...">
+                            <button id="add-todo-btn">Add Task</button>
+                        </div>
+                        <ul id="todo-list" class="todo-list">
+                            <!-- Tasks will be added here dynamically -->
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- New Section for Calendar -->
+                <section class="calendar-section">
+                    <h2>Calendar</h2>
+                    <div class="calendar-container">
+                        <div class="calendar-header">
+                            <button id="prevMonth">&lt;</button>
+                            <h3 id="monthYear"></h3>
+                            <button id="nextMonth">&gt;</button>
+                        </div>
+                        <div class="calendar-weekdays">
+                            <div>Sun</div>
+                            <div>Mon</div>
+                            <div>Tue</div>
+                            <div>Wed</div>
+                            <div>Thu</div>
+                            <div>Fri</div>
+                            <div>Sat</div>
+                        </div>
+                        <div class="calendar-days" id="calendarDays">
+                            <!-- Days will be generated here by JavaScript -->
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="two-column-grid">
+                <!-- New Section for Google Apps -->
+                <section class="google-apps-list">
+                    <h2>Google Apps</h2>
+                    <div id="google-apps-grid" class="ai-tools-grid">
+                        <a href="https://mail.google.com/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">📧</div>
+                            <h3>Gmail</h3>
+                        </a>
+                        <a href="https://drive.google.com/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">☁️</div>
+                            <h3>Drive</h3>
+                        </a>
+                        <a href="https://docs.google.com/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">📄</div>
+                            <h3>Docs</h3>
+                        </a>
+                        <a href="https://meet.google.com/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">🎥</div>
+                            <h3>Meet</h3>
+                        </a>
+                        <a href="https://calendar.google.com/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">📅</div>
+                            <h3>Calendar</h3>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- New Section for Productivity Tools -->
+                <section class="productivity-tools-list">
+                    <h2>Other Productivity Tools</h2>
+                    <div id="productivity-tools-grid" class="ai-tools-grid">
+                        <a href="https://slack.com/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">💬</div>
+                            <h3>Slack</h3>
+                        </a>
+                        <a href="https://trello.com/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">📋</div>
+                            <h3>Trello</h3>
+                        </a>
+                        <a href="https://notion.so/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">📝</div>
+                            <h3>Notion</h3>
+                        </a>
+                        <a href="https://zoom.us/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">🎦</div>
+                            <h3>Zoom</h3>
+                        </a>
+                        <a href="https://github.com/" target="_blank" class="ai-tool-card">
+                            <div class="tool-icon">🐙</div>
+                            <h3>GitHub</h3>
+                        </a>
+                    </div>
+                </section>
+            </div>
+
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
